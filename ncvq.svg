@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 574 148" width="574" height="148">
+  <title>ncvq</title>
+  <style>
+    @keyframes scan { 0%, 20%, 100% { opacity: 1 } 10% { opacity: .1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      #lines { animation: scan 6s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="silver" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".32" stop-color="#eeeeee"/>
+      <stop offset=".62" stop-color="#bcbcbc"/>
+      <stop offset="1" stop-color="#818181"/>
+    </linearGradient>
+    <pattern id="scan" width="8" height="6" patternUnits="userSpaceOnUse">
+      <path stroke="#000000" stroke-opacity=".28" d="M0 0h8"/>
+    </pattern>
+    <g id="logo" fill-rule="evenodd">
+      <path d="M0 0h30v10h10V0h70v10h10v10h10v80H90V30H40v70H0Z"/>
+      <path d="M160 0h100v30h-80v40h80v30H160V90h-10V80h-10V20h10V10h10Z"/>
+      <path d="M270 0h40v40h10v20h10v10h10V60h10V40h10V0h40v50h-10v20h-10v10h-10v10h-10v10h-50V90h-10V80h-10V70h-10V50h-10Z"/>
+      <path d="M430 0h70v10h10V0h30v130h-40V90h-10v10h-60V90h-10V80h-10V20h10V10h10Zm20 30v40h50V30Z"/>
+    </g>
+  </defs>
+    <g transform="translate(22 3) skewX(-10)">
+      <use xlink:href="#logo" x="7" y="12" fill="#000000"/>
+      <use xlink:href="#logo" x="4" y="7" fill="#464646"/>
+      <use xlink:href="#logo" fill="url(#silver)"/>
+      <use xlink:href="#logo" id="lines" fill="url(#scan)"/>
+    </g>
+</svg>
